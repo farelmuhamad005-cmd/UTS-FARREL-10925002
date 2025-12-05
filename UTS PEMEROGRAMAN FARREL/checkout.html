@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Check Out Produk</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: #f2f2f2;
+    }
+    .container{
+        width: 60%;
+        margin: auto;
+    }
+    .checkout-box{
+        background: white;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 12px;
+        margin-top: 30px;
+    }
+    img{
+        width: 220px;
+        height: 220px;
+        border-radius: 10px;
+    }
+    .banner{
+        background: #000000;
+        color: white;
+        padding: 15px;
+        margin-bottom: 20px;
+        font-size: 24px;
+        border-radius: 10px;
+    }
+    .btn{
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 16px;
+        background: black;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px; 
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .form-input{
+        width: 80%;
+        padding: 10px;
+        margin-top: 8px;
+        border: 1px solid #bbb;
+        border-radius: 8px;
+    }
+    select, textarea{
+        width: 80%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #bbb;
+        margin-top: 8px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="banner">CHECK OUT PRODUK</div>
+
+<div class="container">
+
+    <div class="checkout-box">
+
+      <hr><br>
+
+        <h3>Form Check Out</h3>
+
+        <form action="transaksi.html">
+            <input class="form-input" type="number" name="jumlah" value="1" min="1" placeholder="Jumlah"><br><br>
+
+            <select name="ukuran">
+                <option>Pilih Metode pembayaran</option>
+                <option>BCA</option>
+                <option>QRIS</option>
+                <option>Mandiri</option>
+                <option>BRI</option>
+            </select><br><br>
+
+            <select name="ukuran">
+                <option>Pilih Kurir</option>
+                <option>JNE</option>
+                <option>JNT</option>
+                <option>LION</option>
+            </select><br><br>
+
+            <textarea name="catatan" rows="4" placeholder="Catatan tambahan..."></textarea><br><br>
+
+            <button class="btn" type="submit">Lanjut ke Pembayaran</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+<footer>
+        <p>&copy; 2025 Toko Farrel</p>
+    </footer>
+</html>
